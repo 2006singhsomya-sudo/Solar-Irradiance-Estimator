@@ -35,6 +35,16 @@ Datasets Used
 
 ## Tech stack
 Python, PyTorch, pandas, NumPy, scikit-learn (training), Plotly, Streamlit, Google Colab
+| Layer | Technology |
+|---|---|
+|   |   |
+|   |   |
+|   |   |
+|   |   |
+|   |   |
+|   |   |
+|   |   |
+|   |   |
 
 ## Project structure
     app.py              Streamlit app
