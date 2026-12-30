@@ -10,6 +10,14 @@ A machine learning app that estimates hourly solar irradiance for **Ahmedabad, B
 | Batch CSV | Predicts irradiance for an uploaded hourly file |
 | Model insights | Shows validation and test scores |
 
+📂Kaggle Dataset Details & Local Setup Structure
+Datasets Used
+| Dataset | Source | Description |
+|---|---|---|
+| Ahmedabad solar irradiance.csv | Kaggle |
+| Bengluru solar irradiance.csv | Kaggle |
+| Mumbai Solar irradiance.csv | Kaggle | 
+
 ## Model
 - **Type:** residual neural network (ResMLP) built in PyTorch, with 3 residual blocks of width 384
 - **Inputs:** 32 features covering time, solar zenith angle, weather, earlier weather values and 24-hour averages
