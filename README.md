@@ -53,5 +53,7 @@ Python, PyTorch, pandas, NumPy, scikit-learn (training), Plotly, Streamlit, Goog
 
 
 | Member 1 | Sourabh Choudhary |
+
 | Member 2 | Shreas Shivam |
+
 | Member 3 | Somya Singh |
