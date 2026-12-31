@@ -37,14 +37,14 @@ Datasets Used
 Python, PyTorch, pandas, NumPy, scikit-learn (training), Plotly, Streamlit, Google Colab
 | Layer | Technology |
 |---|---|
-|   |   |
-|   |   |
-|   |   |
-|   |   |
-|   |   |
-|   |   |
-|   |   |
-|   |   |
+| Programming | Python |
+| Modelling | PyTorch  |
+| Preprocessing | pandas  |
+| Calculations | NumPy |
+| Evaluation | scikit-learn |
+|  Visualisation | Plotly |
+| Interface | Streamlit |
+| Training | Google Colab |
 
 ## Project structure
     app.py              Streamlit app
